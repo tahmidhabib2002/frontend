@@ -22,7 +22,7 @@ A single-page app in plain JavaScript with Tailwind CSS (CDN) and Lucide icons. 
 npx serve .
 ```
 
-The API address is set by `window.API_BASE` at the top of `js/app.js`.
+The API address is set by the `api-base` meta tag in `index.html`.
 
 ## Structure
 
